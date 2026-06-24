@@ -29,7 +29,9 @@
 
 Версии-издания публикуются через [Releases](../../releases). Печатные версии собираются периодически.
 
-📖 **Читать книгу:** [releases/ru/future-arrived-ru.md](releases/ru/future-arrived-ru.md)
+📖 **Читать книгу:** [releases/ru/future-arrived-ru.md](releases/ru/future-arrived-ru.md) · [HTML-версия](releases/ru/future-arrived-ru.html)
+
+HTML-релиз собирается из русского markdown-источника командой `python3 build.py`.
 
 ## Как поучаствовать
 
